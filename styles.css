@@ -96,6 +96,7 @@ h1 em, h2 em { color: var(--gold-light); font-style: normal; }
 .service-card { min-width: 0; border: 1px solid #ecebe7; background: var(--white); transition: box-shadow .25s ease, transform .25s ease; }
 .service-card:hover { transform: translateY(-4px); box-shadow: 0 16px 38px rgba(16,28,44,.1); }
 .service-card > img { height: 205px; object-fit: cover; }
+.service-card > img.service-image-contain { object-fit: contain; background: var(--paper); }
 .service-info { position: relative; min-height: 190px; padding: 21px 22px 23px; }
 .service-number { display: inline-block; margin-bottom: 8px; color: #ad8d5a; font: 700 10px var(--display); letter-spacing: .12em; }
 .service-info h3 { margin: 0 35px 9px 0; color: var(--navy); font-size: 16px; font-weight: 700; letter-spacing: -.02em; }
