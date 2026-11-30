@@ -110,7 +110,7 @@ h1 em, h2 em { color: var(--gold-light); font-style: normal; }
 .values { color: var(--white); background: var(--navy); }
 .values-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 100px; }
 .values-intro { padding-top: 12px; }
-.values-intro h2, .contact-details h2 { margin: 0 0 21px; font-size: clamp(38px, 4vw, 51px); font-weight: 600; letter-spacing: -.055em; line-height: 1.17; }
+.values-intro h2, .contact-details h1, .contact-details h2 { margin: 0 0 21px; font-size: clamp(38px, 4vw, 51px); font-weight: 600; letter-spacing: -.055em; line-height: 1.17; }
 .values-intro > p:not(.eyebrow) { max-width: 350px; margin-bottom: 25px; color: #c3cbd2; font-size: 13px; }
 .values-list article { display: grid; grid-template-columns: 46px 1fr; gap: 12px; padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,.13); }
 .values-list article:first-child { padding-top: 0; }
@@ -130,7 +130,7 @@ h1 em, h2 em { color: var(--gold-light); font-style: normal; }
 
 .contact { color: var(--white); background: var(--navy-deep); }
 .contact-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 95px; align-items: start; }
-.contact-details h2 { margin-bottom: 17px; }
+.contact-details h1, .contact-details h2 { margin-bottom: 17px; }
 .contact-lead { max-width: 355px; margin-bottom: 34px; color: #c3cbd2; font-size: 13px; }
 .contact-block { margin-top: 22px; }
 .contact-label { display: block; margin-bottom: 7px; color: var(--gold-light); font-size: 9px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
@@ -220,7 +220,7 @@ h1 em, h2 em { color: var(--gold-light); font-style: normal; }
   .service-card-wide .service-info { padding: 19px; }
   .values-grid { grid-template-columns: 1fr; gap: 42px; }
   .values-intro { max-width: 520px; }
-  .values-intro h2, .contact-details h2 { font-size: 43px; }
+  .values-intro h2, .contact-details h1, .contact-details h2 { font-size: 43px; }
   .values-list article { padding: 13px 0; }
   .purpose-grid { grid-template-columns: 1fr; gap: 12px; }
   .purpose-grid article { min-height: 0; padding: 22px; }
@@ -257,7 +257,7 @@ h1 em, h2 em { color: var(--gold-light); font-style: normal; }
   .service-card-wide { grid-column: auto; display: block; }
   .service-card-wide > img { height: 205px; }
   .service-card-wide .service-info { padding: 20px; }
-  .values-intro h2, .contact-details h2 { font-size: 39px; }
+  .values-intro h2, .contact-details h1, .contact-details h2 { font-size: 39px; }
   .contact-details { display: block; }
   .contact-form { padding: 22px 18px; }
   .form-heading span { display: block; margin-top: 3px; }
